@@ -19,7 +19,6 @@ Project Objectives
 Tools and Technologies
 
 * Microsoft Excel
-* SQL
 * Power BI
 * DAX
 * GitHub
@@ -54,7 +53,7 @@ Business Recommendations
 
 Project Outcome
 
-This project demonstrates the application of Excel, SQL and Power BI in analysing retail business data, identifying performance trends and communicating actionable business insights through interactive dashboards.
+This project demonstrates the application of Excel and Power BI in analyzing and visualizing fashion retail business data. It highlights the ability to identify performance trends and communicating actionable business insights through interactive dashboards.
 
 Author
 
